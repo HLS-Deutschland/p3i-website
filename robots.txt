@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p3i.si/sitemap.xml
